@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="nav-cont">
+            <div class="item-nav">
+                <h1 class="heading">WE School</h1>
+                <p class="heading">Web Development and Programming</p>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="item-nav mobile-nav">
+                <ul type="none">
+                    <li><a class="link" href="index.html">home</a></li>
+                    <li><a class="link" href="about.html">about</a></li>
+                    <li><a class="link" href="blog.html">blog</a></li>
+                    <li><a class="link" href="contact.html">contact</a></li>
+                    <li><a class="link" href="Login.html">login</a></li>
+                    <li><a class="link" href="Register.html">register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container-like">
+        <div class="register-form-container">
+            <form class="register-form">
+                <h2>Create an account</h2>
+                <div class="int">
+                    <label for="username">Username</label>
+                    <input id="username" name="username" class="input-field" type="text" required>
+                </div>
+                
+                <div class="int">
+                    <label for="reg-email">Email</label>
+                    <input id="reg-email" name="email" class="input-field" type="email" required>
+                </div>
+
+                <div class="int">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" class="input-field" type="password" required>
+                </div>
+
+                <div class="int">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input id="confirm-password" name="confirm-password" class="input-field" type="password" required>
+                </div>
+
+                <div class="int check-row">
+                    <input id="terms" name="terms" type="checkbox" required>
+                    <label for="terms">I agree to the terms and privacy</label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Register</button>
+                </div>
+
+                <p class="center-note">Already have an account? <a href="Login.html">Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 WE School. All rights reserved.</p>
+    </footer>
+</body>
+</html>

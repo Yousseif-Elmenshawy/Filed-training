@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="nav-cont">
+            <div class="item-nav">
+                <h1 class="heading">WE School</h1>
+                <p class="heading">Web Development and Programming</p>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="item-nav mobile-nav">
+                <ul type="none">
+                    <li><a class="link" href="index.html">home</a></li>
+                    <li><a class="link" href="about.html">about</a></li>
+                    <li><a class="link" href="blog.html">blog</a></li>
+                    <li><a class="link" href="contact.html">contact</a></li>
+                    <li><a class="link" href="Login.html">login</a></li>
+                    <li><a class="link" href="Register.html">register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container-login">
+        <div id="items-2">
+            <form>
+                <h2>Login to Your account</h2>
+                <div class="int">
+                    <label for="int-1">Username</label><br>
+                    <input id="int-1" type="text" required >
+                </div><br>
+                
+                <div class="int">
+                    <label for="int-1">Password</label><br>
+                    <input id="int-1" type="password" required >
+                </div><br>
+
+                <div class="int">
+                    <label for="int-1">Remember me</label>
+                    <input id="int-w" type="checkbox" required >
+                </div>
+
+                <input id="Btn" type="submit" value="Login">
+
+                <p style="text-align: center;">Don't have an account? <a href="Register.html">Register</a></p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 WE School. All rights reserved.</p>
+    </footer>
+</body>
+</html>

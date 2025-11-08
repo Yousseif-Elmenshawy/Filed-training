@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="nav-cont">
+            <div class="item-nav">
+                <h1 class="heading">WE School</h1>
+                <p class="heading">Web Development and Programming</p>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="item-nav mobile-nav">
+                <ul type="none">
+                    <li><a class="link" href="index.html">home</a></li>
+                    <li><a class="link" href="about.html">about</a></li>
+                    <li><a class="link" href="blog.html">blog</a></li>
+                    <li><a class="link" href="contact.html">contact</a></li>
+                    <li><a class="link" href="Login.html">login</a></li>
+                    <li><a class="link" href="Register.html">register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <h2>Contact us</h2>
+    <div class="container-contact">
+        
+        <div class="cont-item">
+            <form class="contact-form">
+                <div class="int">
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" class="input-field" type="text" required>
+                </div>
+
+                <div class="int">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" class="input-field" type="email" required>
+                </div>
+
+                <div class="int">
+                    <label for="subject">Subject</label>
+                    <input id="subject" name="subject" class="input-field" type="text" required>
+                </div>
+
+                <div class="int">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" class="input-field" rows="4" required></textarea>
+                </div>
+
+                <div class="int check-row">
+                    <input id="remember" name="remember" type="checkbox">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <div class="int">
+                    <input id="Btn" class="submit-btn" type="submit" value="Send Message">
+                </div>
+        </div>
+        <div class="cont-item">
+            <h2>Our office</h2>
+            <p style="padding: 10px;">We school Headquarters <br><br> Address---,Portsaid <br><br> Email: @infowechool.com <br><br> phone 20+ 100 000 0000</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 WE School. All rights reserved.</p>
+    </footer>
+</body>
+</html>
